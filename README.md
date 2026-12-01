@@ -1,2 +1,5 @@
-# MMC-ELM327-releases
-Public APK releases for MMC ELM Reader
+# MMC ELM Reader
+
+Публичные сборки Android-приложения. Исходный код в этом репозитории не хранится.
+
+Текущая версия записана в `version.json`. Файл APK лежит в Release с тем же номером.
