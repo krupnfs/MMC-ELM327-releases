@@ -1,3 +1,5 @@
+![Скачиваний APK](https://shields.io)
+
 # MMC ELM Reader
 
 Android-приложение для чтения и записи кодировок электронных блоков автомобилей Mitsubishi с помощью обычного Bluetooth-адаптера ELM327.
