@@ -1,4 +1,5 @@
-![APK Downloads](https://shields.io)
+![Скачиваний APK](https://badgen.net)
+
 
 # MMC ELM Reader
 
