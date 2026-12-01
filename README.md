@@ -1,4 +1,4 @@
-![Скачиваний APK](https://badgen.net)
+![GitHub Downloads (specific asset, all releases)](https://img.shields.io/github/downloads/krupnfs/MMC-ELM327-releases/MmcElmReader.apk)
 
 
 # MMC ELM Reader
