@@ -35,7 +35,7 @@ Android-приложение для чтения и записи кодиров�
 
 В этом репозитории размещаются только готовые сборки программы (исходный код здесь не публикуется):
 * В корне репозитория находится файл `version.json`, содержащий номер актуальной версии и прямую ссылку на скачивание APK.
-* В разделе **Releases** выложен сам установочный файл `MmcElmReader.apk` (текущая версия — **0.124**).
+* В разделе **Releases** выложен сам установочный файл `MmcElmReader.apk` (текущая версия — **0.133**).
 
 ## Установка и обновление
 
@@ -79,7 +79,7 @@ Coding maps are available for the following ECU families:
 
 This repository hosts only compiled builds of the application (source code is not published here):
 * The repository root contains `version.json` with the current version number and a direct download link for the APK.
-* The **Releases** section contains the `MmcElmReader.apk` installer file (current version — **0.124**).
+* The **Releases** section contains the `MmcElmReader.apk` installer file (current version — **0.133**).
 
 ## Installation and Updates
 
