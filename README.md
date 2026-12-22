@@ -12,7 +12,7 @@ Android-приложение для чтения и записи кодиров�
 * **Кодирование блоков:** чтение и запись варианта ETACS, пользовательской кодировки (Custom) и кодировки двигателя, а также работа с ранее сохранёнными файлами `.kon` и `.cuf`.
 * **Два режима работы:** режим новичка с понятными названиями функций и опытный режим с полными таблицами параметров.
 * **Диагностика:** чтение и стирание кодов неисправностей (ошибок).
-* **Сервисные функции:** калибровка датчика угла поворота руля (SAS) и G-сенсора, настройка межсервисного интервала, работа с VIN, сброс счётчика деградации масла CVT, настройка индикатора ремня безопасности, просмотр показаний датчиков климата и тесты приборной панели.
+* **Сервисные функции:** чтение текущего пробега, угла руля и состояния индикатора ремня, калибровка датчика угла поворота руля (SAS) и G-сенсора, настройка межсервисного интервала, работа с VIN, сброс счётчика деградации масла CVT, настройка индикатора ремня безопасности, просмотр показаний датчиков климата и тесты приборной панели.
 
 *(Функции смены PIN-кода иммобилайзера и генератора ключей в программе отсутствуют).*
 
@@ -35,7 +35,7 @@ Android-приложение для чтения и записи кодиров�
 
 В этом репозитории размещаются только готовые сборки программы (исходный код здесь не публикуется):
 * В корне репозитория находится файл `version.json`, содержащий номер актуальной версии и прямую ссылку на скачивание APK.
-* В разделе **Releases** выложен сам установочный файл `MmcElmReader.apk` (текущая версия — **0.215**).
+* В разделе **Releases** выложен сам установочный файл `MmcElmReader.apk` (текущая версия — **0.217**).
 
 ## Установка и обновление
 
@@ -56,7 +56,7 @@ An Android application for reading and writing electronic control unit (ECU) cod
 * **ECU Coding:** read and write ETACS variant coding, custom coding, and engine coding, as well as open and edit previously saved `.kon` and `.cuf` files.
 * **Two Operation Modes:** a beginner mode with clear feature descriptions and an expert mode with full parameter tables.
 * **Diagnostics:** read and clear diagnostic trouble codes (DTCs).
-* **Service Functions:** steering angle sensor (SAS) calibration, G-sensor calibration, service reminder interval setup, VIN operations, CVT oil degradation counter reset, seatbelt indicator settings, climate sensor readings, and instrument cluster tests.
+* **Service Functions:** current mileage, steering angle and seatbelt indicator state, steering angle sensor (SAS) calibration, G-sensor calibration, service reminder interval setup, VIN operations, CVT oil degradation counter reset, seatbelt indicator settings, climate sensor readings, and instrument cluster tests.
 
 *(Immobilizer PIN change and key generator functions are not included in the application).*
 
@@ -79,7 +79,7 @@ Coding maps are available for the following ECU families:
 
 This repository hosts only compiled builds of the application (source code is not published here):
 * The repository root contains `version.json` with the current version number and a direct download link for the APK.
-* The **Releases** section contains the `MmcElmReader.apk` installer file (current version — **0.215**).
+* The **Releases** section contains the `MmcElmReader.apk` installer file (current version — **0.217**).
 
 ## Installation and Updates
 
