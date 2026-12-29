@@ -1,6 +1,6 @@
 {
-  "versionCode": 265,
-  "versionName": "0.265",
-  "url": "https://github.com/krupnfs/MMC-ELM327-releases/releases/download/0.265/MmcElmReader.apk",
-  "notes": "- Обновил раздел перепиновки ABS в ASC теперь можно выбрать тип привода и коробки, программа выдаст результаты которые можно поставить на машину, а так же закодирует ETACS и Engine. Кодирование в тестовом режиме, т.к. информация вся бралась из Drive2, где то могут быть нестыковки"
+  "versionCode": 275,
+  "versionName": "0.275",
+  "url": "https://github.com/krupnfs/MMC-ELM327-releases/releases/download/0.275/MmcElmReader.apk",
+  "notes": "- В пункте модели автомобиля рядом с названием теперь виден заводской код, например LANCER (3H41)\n- Так же подписаны модель в кодировке двигателя и линейка магнитолы там, где этот код есть в карте"
 }
